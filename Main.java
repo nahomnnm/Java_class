@@ -3,7 +3,7 @@ class Person {
     void walk() { System.out.println("Walking..."); }
 }
 class Employee extends Person {
-    void work() { System.out.println("Working..."); }
+    void work() { System.out.println("Working up..."); }
 }
 class Manager extends Employee {
     void manage() { System.out.println("Managing..."); }
